@@ -745,3 +745,8 @@ main section > h1::after {
     max-height: 380px;
   }
 }
+.split > img[src$="booth.jpg"] {
+  height: auto;
+  max-height: none;
+  border-radius: 18px;
+}
